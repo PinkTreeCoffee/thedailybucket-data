@@ -9,5 +9,6 @@ To add a bucket:
    - `date`, `file`, `place`
    - `weather`: `low`, `high` (F), `rain` (inches), `wind` (mph, optional), `cushion` (Weather+ in percent)
    - `highlight`: the YouTube video id. If it is left empty, the page looks for a recent upload titled like "Dec 22 Highlight".
+   - `tagline`: one line shown under the big number (optional). Without it, the page says so when the first driver swing cleared
    - `skip`: clubs the monitor didn't pick up (optional)
    - `bad`: shot numbers to leave out (optional)
