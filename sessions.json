@@ -81,5 +81,22 @@
     "skip": [
       "3w"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "file": "2026-12-24.csv",
+    "place": "Mint Valley range",
+    "highlight": "K9j2tO6JjTA",
+    "full": "",
+    "times": [],
+    "weather": {
+      "low": 44,
+      "high": 47,
+      "rain": 0.08,
+      "cushion": 4
+    },
+    "skip": [
+      "sw"
+    ]
   }
 ]
